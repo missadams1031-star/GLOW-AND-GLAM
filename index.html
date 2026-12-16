@@ -3,370 +3,561 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>GLOW & GLAM | Beauty, Hair & Self-Care</title>
+    <title>GLOWMORA | Everything Beauty. All in One Place.</title>
+
     <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 </head>
 
 <body>
 
-<header class="hero">
-    <p class="top-label">WELCOME TO</p>
-    <h1>GLOW & GLAM</h1>
-    <p>BEAUTY, HAIR & SELF-CARE</p>
-    <p class="hero-message">
-        One destination. Two beauty brands. Endless confidence.
-    </p>
-    <a href="#aura" class="hero-button">Explore Our Collection</a>
-</header>
+<header class="site-header">
+    <a href="#home" class="logo">GLOWMORA<span>.</span></a>
 
-<nav>
-    <a href="#home">Home</a>
-    <a href="#about">About</a>
-    <a href="#aura">Aura Glow</a>
-    <a href="#kezzy">Braids Collection</a>
-    <a href="#cart">My Cart (<span id="nav-cart-count">0</span>)</a>
-    <a href="#contact">Contact</a>
-</nav>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About Us</a>
+        <a href="#aura-glow">Aura Glow</a>
+        <a href="#braids">Braids Collection</a>
+        <a href="#cart">My Cart (<span id="nav-cart-count">0</span>)</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
 
 <main>
 
-<section id="home" class="welcome">
-    <p class="eyebrow">BEAUTY STARTS HERE</p>
-    <h2>Look Good. Feel Good. Glow.</h2>
-    <p>
-        Discover beautiful hair and refreshing self-care products
-        from our two unique brands.
-    </p>
-    <a href="#aura" class="main-button">Shop Now</a>
-</section>
+    <!-- HOMEPAGE HERO -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <p class="eyebrow">WELCOME TO YOUR BEAUTY DESTINATION</p>
 
-<section id="about" class="about">
-    <p class="eyebrow">OUR STORY</p>
-    <h2>About GLOW & GLAM</h2>
-    <p>
-        Welcome to GLOW & GLAM, your one-stop destination for
-        beauty, hair and self-care.
-    </p>
-    <p>
-        Through Aura Glow and Braids Collection, we bring you
-        quality shower gels and beautiful hair products to help
-        you look good, feel good and stay confident.
-    </p>
-</section>
+            <h1>
+                Everything Beauty.<br>
+                <span>All in One Place.</span>
+            </h1>
 
-<section id="aura" class="brand-section aura-section">
-    <p class="eyebrow">REFRESH. RELAX. GLOW.</p>
-    <h2>Aura Glow</h2>
-    <p class="brand-description">
-        Your self-care deserves something special.
-    </p>
+            <p>
+                Discover beautiful body-care essentials and gorgeous
+                braiding extensions, carefully brought together for you.
+            </p>
 
-    <div class="product-container">
-
-        <div class="product">
-            <img src="images/oud-and-silk.jpg" alt="Oud and Silk shower gel">
-            <h3>Oud and Silk</h3>
-            <p>Enjoy a luxurious and refreshing bathing experience.</p>
-            <p class="product-price">GH₵150</p>
-<button onclick="addToCart('Oud & Silk', 150)">
-    Add to Cart
-</button>
+            <div class="hero-buttons">
+                <a href="#aura-glow" class="btn primary-btn">Shop Body Care</a>
+                <a href="#braids" class="btn outline-btn">Explore Braids</a>
+            </div>
         </div>
 
-        <div class="product">
-            <img src="images/stress-relief-minty.jpg" alt="Stress Relief Minty shower gel">
-            <h3>Stress Relief (Minty)</h3>
-            <p>Enjoy a refreshing minty bathing experience.</p>
-           <p class="product-price">GH₵150</p>
-<button onclick="addToCart('Stress Relief(Minty)', 150)">
-    Add to Cart
-</button>
+        <div class="hero-decoration">
+            <div class="hero-circle">
+                <span>Beauty</span>
+                <strong>Begins<br>With You</strong>
+                <small>GLOWMORA</small>
+            </div>
+        </div>
+    </section>
+
+    <!-- BRAND INTRODUCTION -->
+    <section class="welcome section-padding">
+        <p class="eyebrow">A LITTLE SOMETHING FOR YOU</p>
+
+        <h2>Your Beauty, Your Confidence, Your Glow.</h2>
+
+        <p>
+            From everyday self-care to beautiful hairstyles,
+            GLOWMORA brings your beauty essentials together
+            in one convenient shopping destination.
+        </p>
+
+        <div class="brand-tags">
+            <span>Self-care</span>
+            <span>Hair essentials</span>
+            <span>Everyday beauty</span>
+        </div>
+    </section>
+
+    <!-- ABOUT US -->
+    <section class="about section-padding" id="about">
+        <div class="about-text">
+            <p class="eyebrow">GET TO KNOW US</p>
+
+            <h2>Beauty Made Easy.</h2>
+
+            <p>
+                Welcome to GLOWMORA, your beauty and self-care
+                shopping destination. We bring together two
+                collections to make shopping for your beauty
+                essentials easier.
+            </p>
+
+            <p>
+                Explore Aura Glow for body-care essentials and
+                Braids Collection for beautiful braiding extensions.
+                Everything you need, all in one place.
+            </p>
+
+            <a href="#aura-glow" class="text-link">Explore our collections →</a>
         </div>
 
-    </div>
-</section>
+        <div class="about-art">
+            <span class="art-flower">✿</span>
+            <p>Feel good.<br>Look good.<br><strong>Glow beautifully.</strong></p>
+        </div>
+    </section>
 
-<section id="braids" class="brand-section braids-section">
-    <p class="eyebrow">BEAUTY IN EVERY STRAND</p>
-    <h2>BRAIDS Collection</h2>
-    <p class="brand-description">
-        Beautiful Hair. Beautiful Confidence.
-    </p>
+    <!-- AURA GLOW -->
+    <section class="product-section aura-section section-padding" id="aura-glow">
 
-    <div class="product-container">
-
-        <div class="product">
-            <img src="images/bodywave.jpg" alt="Bodywave curls">
-            <h3>Bodywave Curls</h3>
-            <p>Beautiful, soft and bouncy curls.</p>
-          <p class="product-price">GH₵40</p>
-<select>
-    <option>1 - Jet Black</option>
-    <option>1B - Natural Black</option>
-    <option>2 - Darkest Brown</option>
-    <option>4 - Medium Brown</option>
-    <option>27 - Honey Blonde</option>
-    <option>30 - Light Auburn</option>
-    <option>33 - Dark Auburn</option>
-    <option>350 - Copper Orange</option>
-    <option>613 - Light Blonde</option>
-    <option>BUG - Burgundy</option>
-    <option>99J - Wine</option>
-    <option>Red</option>
-    <option>Pink</option>
-    <option>Purple</option>
-    <option>Blue</option>
-    <option>Green</option>
-    <option>Grey</option>
-    <option>White</option>
-    <option>T1B/27 - Black to Honey Blonde</option>
-    <option>T1B/30 - Black to Auburn</option>
-    <option>T1B/350 - Black to Copper</option>
-    <option>T1B/BUG - Black to Burgundy</option>
-    <option>Other colour (we will contact you)</option>
-</select>
-
-<button onclick="addToCart('Bodywave - ' + this.previousElementSibling.value, 40)">
-    Add to Cart
-</button>
-
+        <div class="section-heading">
+            <p class="eyebrow">YOUR SELF-CARE CORNER</p>
+            <h2>Aura Glow</h2>
+            <p>Make every shower and self-care moment special.</p>
         </div>
 
-        <div class="product">
-            <img src="images/bone-straight.jpg" alt="Bone straight hair">
-            <h3>Bone Straight</h3>
-            <p>Sleek, smooth and elegant hair.</p>
-             <p class="product-price">GH₵40</p>
-<select>
-    <option>1 - Jet Black</option>
-    <option>1B - Natural Black</option>
-    <option>2 - Darkest Brown</option>
-    <option>4 - Medium Brown</option>
-    <option>27 - Honey Blonde</option>
-    <option>30 - Light Auburn</option>
-    <option>33 - Dark Auburn</option>
-    <option>350 - Copper Orange</option>
-    <option>613 - Light Blonde</option>
-    <option>BUG - Burgundy</option>
-    <option>99J - Wine</option>
-    <option>Red</option>
-    <option>Pink</option>
-    <option>Purple</option>
-    <option>Blue</option>
-    <option>Green</option>
-    <option>Grey</option>
-    <option>White</option>
-    <option>T1B/27 - Black to Honey Blonde</option>
-    <option>T1B/30 - Black to Auburn</option>
-    <option>T1B/350 - Black to Copper</option>
-    <option>T1B/BUG - Black to Burgundy</option>
-    <option>Other colour (we will contact you)</option>
-</select>
+        <div class="product-grid">
 
-<button onclick="addToCart('Bone straight - ' + this.previousElementSibling.value, 40)">
-    Add to Cart
-</button>
+            <article class="product-card">
+                <div class="product-image">
+                    <img src="images/oud-and-silk.jpg" alt="Oud and Silk shower gel">
+                    <span class="product-label">AURA GLOW</span>
+                </div>
+
+                <div class="product-info">
+                    <h3>Oud &amp; Silk</h3>
+                    <p class="product-description">A body-care essential for your self-care routine.</p>
+                    <p class="product-price">GH₵150.00</p>
+
+                    <button class="add-btn" onclick="addToCart('Oud & Silk', 150)">
+                        Add to Cart
+                    </button>
+                </div>
+            </article>
+
+            <article class="product-card">
+                <div class="product-image">
+                    <img src="images/stress-relief-minty.jpg" alt="Stress Relief Minty shower gel">
+                    <span class="product-label">AURA GLOW</span>
+                </div>
+
+                <div class="product-info">
+                    <h3>Stress Relief (Minty)</h3>
+                    <p class="product-description">Add a refreshing touch to your body-care routine.</p>
+                    <p class="product-price">GH₵150.00</p>
+
+                    <button class="add-btn" onclick="addToCart('Stress Relief (Minty)', 150)">
+                        Add to Cart
+                    </button>
+                </div>
+            </article>
+
+        </div>
+    </section>
+
+    <!-- BRAIDS COLLECTION -->
+    <section class="product-section braids-section section-padding" id="braids">
+
+        <div class="section-heading">
+            <p class="eyebrow">YOUR HAIR, YOUR STYLE</p>
+            <h2>Braids Collection</h2>
+            <p>Find beautiful extensions for your next hairstyle. Choose your preferred colour before adding to cart.</p>
         </div>
 
-        <div class="product">
-            <img src="images/deepwave.jpg" alt="Deep wave curls">
-            <h3>Deep Wave Curls</h3>
-            <p>Full, beautiful and defined curls.</p>
-             <p class="product-price">GH₵40</p>
-<select>
-    <option>1 - Jet Black</option>
-    <option>1B - Natural Black</option>
-    <option>2 - Darkest Brown</option>
-    <option>4 - Medium Brown</option>
-    <option>27 - Honey Blonde</option>
-    <option>30 - Light Auburn</option>
-    <option>33 - Dark Auburn</option>
-    <option>350 - Copper Orange</option>
-    <option>613 - Light Blonde</option>
-    <option>BUG - Burgundy</option>
-    <option>99J - Wine</option>
-    <option>Red</option>
-    <option>Pink</option>
-    <option>Purple</option>
-    <option>Blue</option>
-    <option>Green</option>
-    <option>Grey</option>
-    <option>White</option>
-    <option>T1B/27 - Black to Honey Blonde</option>
-    <option>T1B/30 - Black to Auburn</option>
-    <option>T1B/350 - Black to Copper</option>
-    <option>T1B/BUG - Black to Burgundy</option>
-    <option>Other colour (we will contact you)</option>
-</select>
-<button onclick="addToCart('Deep wave - ' + this.previousElementSibling.value, 40)">
-    Add to Cart
-</button>
+        <div class="product-grid">
+
+            <!-- BODYWAVE CURLS -->
+            <article class="product-card">
+                <div class="product-image">
+                    <img src="images/bodywave.jpg" alt="Bodywave Curls">
+                    <span class="product-label">BRAIDS COLLECTION</span>
+                </div>
+
+                <div class="product-info">
+                    <h3>Bodywave Curls</h3>
+                    <p class="product-price">GH₵40.00</p>
+
+                    <label class="colour-label" for="colour-bodywave">Select Hair Colour</label>
+                    <select id="colour-bodywave" class="colour-select">
+                        <option value="">Choose a colour</option>
+                        <option>1 - Jet Black</option>
+                        <option>1B - Natural Black</option>
+                        <option>2 - Darkest Brown</option>
+                        <option>4 - Medium Brown</option>
+                        <option>27 - Honey Blonde</option>
+                        <option>30 - Light Auburn</option>
+                        <option>33 - Dark Auburn</option>
+                        <option>350 - Copper Orange</option>
+                        <option>613 - Light Blonde</option>
+                        <option>BUG - Burgundy</option>
+                        <option>99J - Wine</option>
+                        <option>Red</option>
+                        <option>Pink</option>
+                        <option>Purple</option>
+                        <option>Blue</option>
+                        <option>Green</option>
+                        <option>Grey</option>
+                        <option>White</option>
+                        <option>T1B/27 - Black to Honey Blonde</option>
+                        <option>T1B/30 - Black to Auburn</option>
+                        <option>T1B/350 - Black to Copper</option>
+                        <option>T1B/BUG - Black to Burgundy</option>
+                        <option>Other colour (we will contact you)</option>
+                    </select>
+
+                    <button class="add-btn" onclick="addToCart('Bodywave Curls', 40, 'colour-bodywave')">Add to Cart</button>
+                </div>
+            </article>
+
+            <!-- BONE STRAIGHT -->
+            <article class="product-card">
+                <div class="product-image">
+                    <img src="images/bone-straight.jpg" alt="Bone Straight">
+                    <span class="product-label">BRAIDS COLLECTION</span>
+                </div>
+
+                <div class="product-info">
+                    <h3>Bone Straight</h3>
+                    <p class="product-price">GH₵40.00</p>
+
+                    <label class="colour-label" for="colour-bone-straight">Select Hair Colour</label>
+                    <select id="colour-bone-straight" class="colour-select">
+                        <option value="">Choose a colour</option>
+                        <option>1 - Jet Black</option>
+                        <option>1B - Natural Black</option>
+                        <option>2 - Darkest Brown</option>
+                        <option>4 - Medium Brown</option>
+                        <option>27 - Honey Blonde</option>
+                        <option>30 - Light Auburn</option>
+                        <option>33 - Dark Auburn</option>
+                        <option>350 - Copper Orange</option>
+                        <option>613 - Light Blonde</option>
+                        <option>BUG - Burgundy</option>
+                        <option>99J - Wine</option>
+                        <option>Red</option>
+                        <option>Pink</option>
+                        <option>Purple</option>
+                        <option>Blue</option>
+                        <option>Green</option>
+                        <option>Grey</option>
+                        <option>White</option>
+                        <option>T1B/27 - Black to Honey Blonde</option>
+                        <option>T1B/30 - Black to Auburn</option>
+                        <option>T1B/350 - Black to Copper</option>
+                        <option>T1B/BUG - Black to Burgundy</option>
+                        <option>Other colour (we will contact you)</option>
+                    </select>
+
+                    <button class="add-btn" onclick="addToCart('Bone Straight', 40, 'colour-bone-straight')">Add to Cart</button>
+                </div>
+            </article>
+
+            <!-- DEEP WAVE CURLS -->
+            <article class="product-card">
+                <div class="product-image">
+                    <img src="images/deepwave.jpg" alt="Deep Wave Curls">
+                    <span class="product-label">BRAIDS COLLECTION</span>
+                </div>
+
+                <div class="product-info">
+                    <h3>Deep Wave Curls</h3>
+                    <p class="product-price">GH₵40.00</p>
+
+                    <label class="colour-label" for="colour-deepwave">Select Hair Colour</label>
+                    <select id="colour-deepwave" class="colour-select">
+                        <option value="">Choose a colour</option>
+                        <option>1 - Jet Black</option>
+                        <option>1B - Natural Black</option>
+                        <option>2 - Darkest Brown</option>
+                        <option>4 - Medium Brown</option>
+                        <option>27 - Honey Blonde</option>
+                        <option>30 - Light Auburn</option>
+                        <option>33 - Dark Auburn</option>
+                        <option>350 - Copper Orange</option>
+                        <option>613 - Light Blonde</option>
+                        <option>BUG - Burgundy</option>
+                        <option>99J - Wine</option>
+                        <option>Red</option>
+                        <option>Pink</option>
+                        <option>Purple</option>
+                        <option>Blue</option>
+                        <option>Green</option>
+                        <option>Grey</option>
+                        <option>White</option>
+                        <option>T1B/27 - Black to Honey Blonde</option>
+                        <option>T1B/30 - Black to Auburn</option>
+                        <option>T1B/350 - Black to Copper</option>
+                        <option>T1B/BUG - Black to Burgundy</option>
+                        <option>Other colour (we will contact you)</option>
+                    </select>
+
+                    <button class="add-btn" onclick="addToCart('Deep Wave Curls', 40, 'colour-deepwave')">Add to Cart</button>
+                </div>
+            </article>
+
+            <!-- ITALIAN CURLS -->
+            <article class="product-card">
+                <div class="product-image">
+                    <img src="images/italian-curls.jpg" alt="Italian Curls">
+                    <span class="product-label">BRAIDS COLLECTION</span>
+                </div>
+
+                <div class="product-info">
+                    <h3>Italian Curls</h3>
+                    <p class="product-price">GH₵40.00</p>
+
+                    <label class="colour-label" for="colour-italian">Select Hair Colour</label>
+                    <select id="colour-italian" class="colour-select">
+                        <option value="">Choose a colour</option>
+                        <option>1 - Jet Black</option>
+                        <option>1B - Natural Black</option>
+                        <option>2 - Darkest Brown</option>
+                        <option>4 - Medium Brown</option>
+                        <option>27 - Honey Blonde</option>
+                        <option>30 - Light Auburn</option>
+                        <option>33 - Dark Auburn</option>
+                        <option>350 - Copper Orange</option>
+                        <option>613 - Light Blonde</option>
+                        <option>BUG - Burgundy</option>
+                        <option>99J - Wine</option>
+                        <option>Red</option>
+                        <option>Pink</option>
+                        <option>Purple</option>
+                        <option>Blue</option>
+                        <option>Green</option>
+                        <option>Grey</option>
+                        <option>White</option>
+                        <option>T1B/27 - Black to Honey Blonde</option>
+                        <option>T1B/30 - Black to Auburn</option>
+                        <option>T1B/350 - Black to Copper</option>
+                        <option>T1B/BUG - Black to Burgundy</option>
+                        <option>Other colour (we will contact you)</option>
+                    </select>
+
+                    <button class="add-btn" onclick="addToCart('Italian Curls', 40, 'colour-italian')">Add to Cart</button>
+                </div>
+            </article>
+
+            <!-- SPIRAL / FRENCH CURLS -->
+            <article class="product-card">
+                <div class="product-image">
+                    <img src="images/spiral-french-curls.jpg" alt="Spiral French Curls">
+                    <span class="product-label">BRAIDS COLLECTION</span>
+                </div>
+
+                <div class="product-info">
+                    <h3>Spiral/French Curls</h3>
+                    <p class="product-price">GH₵40.00</p>
+
+                    <label class="colour-label" for="colour-spiral">Select Hair Colour</label>
+                    <select id="colour-spiral" class="colour-select">
+                        <option value="">Choose a colour</option>
+                        <option>1 - Jet Black</option>
+                        <option>1B - Natural Black</option>
+                        <option>2 - Darkest Brown</option>
+                        <option>4 - Medium Brown</option>
+                        <option>27 - Honey Blonde</option>
+                        <option>30 - Light Auburn</option>
+                        <option>33 - Dark Auburn</option>
+                        <option>350 - Copper Orange</option>
+                        <option>613 - Light Blonde</option>
+                        <option>BUG - Burgundy</option>
+                        <option>99J - Wine</option>
+                        <option>Red</option>
+                        <option>Pink</option>
+                        <option>Purple</option>
+                        <option>Blue</option>
+                        <option>Green</option>
+                        <option>Grey</option>
+                        <option>White</option>
+                        <option>T1B/27 - Black to Honey Blonde</option>
+                        <option>T1B/30 - Black to Auburn</option>
+                        <option>T1B/350 - Black to Copper</option>
+                        <option>T1B/BUG - Black to Burgundy</option>
+                        <option>Other colour (we will contact you)</option>
+                    </select>
+
+                    <button class="add-btn" onclick="addToCart('Spiral/French Curls', 40, 'colour-spiral')">Add to Cart</button>
+                </div>
+            </article>
+
+            <!-- OUTRE BRAIDS -->
+            <article class="product-card">
+                <div class="product-image">
+                    <img src="images/outre-braids.jpg" alt="Outre Braids">
+                    <span class="product-label">BRAIDS COLLECTION</span>
+                </div>
+
+                <div class="product-info">
+                    <h3>Outre Braids</h3>
+                    <p class="product-price">GH₵35.00</p>
+
+                    <label class="colour-label" for="colour-outre-braids">Select Hair Colour</label>
+                    <select id="colour-outre-braids" class="colour-select">
+                        <option value="">Choose a colour</option>
+                        <option>1 - Jet Black</option>
+                        <option>1B - Natural Black</option>
+                        <option>2 - Darkest Brown</option>
+                        <option>4 - Medium Brown</option>
+                        <option>27 - Honey Blonde</option>
+                        <option>30 - Light Auburn</option>
+                        <option>33 - Dark Auburn</option>
+                        <option>350 - Copper Orange</option>
+                        <option>613 - Light Blonde</option>
+                        <option>BUG - Burgundy</option>
+                        <option>99J - Wine</option>
+                        <option>Red</option>
+                        <option>Pink</option>
+                        <option>Purple</option>
+                        <option>Blue</option>
+                        <option>Green</option>
+                        <option>Grey</option>
+                        <option>White</option>
+                        <option>T1B/27 - Black to Honey Blonde</option>
+                        <option>T1B/30 - Black to Auburn</option>
+                        <option>T1B/350 - Black to Copper</option>
+                        <option>T1B/BUG - Black to Burgundy</option>
+                        <option>Other colour (we will contact you)</option>
+                    </select>
+
+                    <button class="add-btn" onclick="addToCart('Outre Braids', 35, 'colour-outre-braids')">Add to Cart</button>
+                </div>
+            </article>
+
+            <!-- OUTRE GODDESS WAVE -->
+            <article class="product-card">
+                <div class="product-image">
+                    <img src="images/outre-goddess-wave.jpg" alt="Outre Goddess Wave">
+                    <span class="product-label">BRAIDS COLLECTION</span>
+                </div>
+
+                <div class="product-info">
+                    <h3>Outre Goddess Wave</h3>
+                    <p class="product-price">GH₵80.00</p>
+
+                    <label class="colour-label" for="colour-goddess">Select Hair Colour</label>
+                    <select id="colour-goddess" class="colour-select">
+                        <option value="">Choose a colour</option>
+                        <option>1 - Jet Black</option>
+                        <option>30 - Light Auburn</option>
+                        <option>33 - Dark Auburn</option>
+                        <option>Other colour (we will contact you)</option>
+                    </select>
+
+                    <button class="add-btn" onclick="addToCart('Outre Goddess Wave', 80, 'colour-goddess')">Add to Cart</button>
+                </div>
+            </article>
+
+        </div>
+    </section>
+
+    <!-- SHOPPING CART -->
+    <section class="cart-section section-padding" id="cart">
+
+        <div class="section-heading">
+            <p class="eyebrow">YOUR SELECTED BEAUTY ESSENTIALS</p>
+            <h2>My Shopping Cart</h2>
+            <p>Review your items before checking out.</p>
         </div>
 
-        <div class="product">
-            <img src="images/italian-curls.jpg" alt="Italian curls">
-            <h3>Italian Curls</h3>
-            <p>Gorgeous curls for a stylish look.</p>
-             <p class="product-price">GH₵40</p>
-<select>
-    <option>1 - Jet Black</option>
-    <option>1B - Natural Black</option>
-    <option>2 - Darkest Brown</option>
-    <option>4 - Medium Brown</option>
-    <option>27 - Honey Blonde</option>
-    <option>30 - Light Auburn</option>
-    <option>33 - Dark Auburn</option>
-    <option>350 - Copper Orange</option>
-    <option>613 - Light Blonde</option>
-    <option>BUG - Burgundy</option>
-    <option>99J - Wine</option>
-    <option>Red</option>
-    <option>Pink</option>
-    <option>Purple</option>
-    <option>Blue</option>
-    <option>Green</option>
-    <option>Grey</option>
-    <option>White</option>
-    <option>T1B/27 - Black to Honey Blonde</option>
-    <option>T1B/30 - Black to Auburn</option>
-    <option>T1B/350 - Black to Copper</option>
-    <option>T1B/BUG - Black to Burgundy</option>
-    <option>Other colour (we will contact you)</option>
-</select>
+        <div class="cart-box">
+            <div class="cart-top">
+                <h3>Your Items (<span id="cart-count">0</span>)</h3>
+                <button class="clear-btn" onclick="clearCart()">Clear Cart</button>
+            </div>
 
-<button onclick="addToCart('Italian curls - ' + this.previousElementSibling.value, 40)">
-    Add to Cart
-</button>
+            <div id="cart-items">
+                <p class="empty-cart">Your cart is empty. Start shopping!</p>
+            </div>
+
+            <div class="cart-total">
+                <span>Order Total</span>
+                <strong id="cart-total">GH₵0.00</strong>
+            </div>
+
+            <p class="cart-note">Delivery charges, if applicable, will be confirmed separately.</p>
         </div>
 
-        <div class="product">
-            <img src="images/spiral-french-curls.jpg" alt="Spiral or French curls">
-            <h3>Spiral / French Curls</h3>
-            <p>Beautiful spiral curls with a lovely finish.</p>
-            <p class="product-price">GH₵40</p>
-<select>
-    <option>1 - Jet Black</option>
-    <option>1B - Natural Black</option>
-    <option>2 - Darkest Brown</option>
-    <option>4 - Medium Brown</option>
-    <option>27 - Honey Blonde</option>
-    <option>30 - Light Auburn</option>
-    <option>33 - Dark Auburn</option>
-    <option>350 - Copper Orange</option>
-    <option>613 - Light Blonde</option>
-    <option>BUG - Burgundy</option>
-    <option>99J - Wine</option>
-    <option>Red</option>
-    <option>Pink</option>
-    <option>Purple</option>
-    <option>Blue</option>
-    <option>Green</option>
-    <option>Grey</option>
-    <option>White</option>
-    <option>T1B/27 - Black to Honey Blonde</option>
-    <option>T1B/30 - Black to Auburn</option>
-    <option>T1B/350 - Black to Copper</option>
-    <option>T1B/BUG - Black to Burgundy</option>
-    <option>Other colour (we will contact you)</option>
-</select>  
+        <!-- CHECKOUT DETAILS -->
+        <div class="checkout-box">
+            <h3>Checkout Details</h3>
+            <p class="checkout-intro">Tell us how you would like to receive your order.</p>
 
-<button onclick="addToCart('spiral or French curls - ' + this.previousElementSibling.value, 40)">
-    Add to Cart
-</button>
+            <form id="checkout-form" onsubmit="checkout(event)">
+
+                <label for="customer-name">Full Name</label>
+                <input type="text" id="customer-name" placeholder="Enter your full name" required>
+
+                <label for="customer-phone">Contact Number</label>
+                <input type="tel" id="customer-phone" placeholder="Enter your phone number" required>
+
+                <p class="delivery-heading">Choose your preferred option</p>
+
+                <div class="fulfilment-options">
+                    <label class="option-card">
+                        <input type="radio" name="fulfilment" value="Delivery" onchange="updateFulfilment()" required>
+                        <span>
+                            <strong>Delivery</strong>
+                            <small>Have your order delivered.</small>
+                        </span>
+                    </label>
+
+                    <label class="option-card">
+                        <input type="radio" name="fulfilment" value="Pickup" onchange="updateFulfilment()" required>
+                        <span>
+                            <strong>Pickup</strong>
+                            <small>Arrange to collect your order.</small>
+                        </span>
+                    </label>
+                </div>
+
+                <div id="delivery-address-box" class="hidden">
+                    <label for="delivery-address">Delivery Location / Address</label>
+                    <textarea id="delivery-address" rows="3" placeholder="Enter your delivery address"></textarea>
+                    <p class="small-note">Delivery charges will be confirmed by the business.</p>
+                </div>
+
+                <div id="pickup-message" class="pickup-message hidden">
+                    Pickup arrangements will be confirmed with you after your order.
+                </div>
+
+                <button type="submit" class="btn primary-btn checkout-btn">
+                    Continue to WhatsApp Checkout
+                </button>
+
+            </form>
         </div>
+    </section>
 
-        <div class="product">
-            <img src="images/outre-braids.jpg" alt="Outre braids">
-            <h3>Outre Braids</h3>
-            <p>Stylish braids for a beautiful appearance.</p>
-             <p class="product-price">GH₵35</p>
-<select>
-    <option>1 - Jet Black</option>
-    <option>1B - Natural Black</option>
-    <option>2 - Darkest Brown</option>
-    <option>4 - Medium Brown</option>
-    <option>27 - Honey Blonde</option>
-    <option>30 - Light Auburn</option>
-    <option>33 - Dark Auburn</option>
-    <option>350 - Copper Orange</option>
-    <option>613 - Light Blonde</option>
-    <option>BUG - Burgundy</option>
-    <option>99J - Wine</option>
-    <option>Red</option>
-    <option>Pink</option>
-    <option>Purple</option>
-    <option>Blue</option>
-    <option>Green</option>
-    <option>Grey</option>
-    <option>White</option>
-    <option>T1B/27 - Black to Honey Blonde</option>
-    <option>T1B/30 - Black to Auburn</option>
-    <option>T1B/350 - Black to Copper</option>
-    <option>T1B/BUG - Black to Burgundy</option>
-    <option>Other colour (we will contact you)</option>
-</select>
-<button onclick="addToCart('outre braids - ' + this.previousElementSibling.value, 35)">
-    Add to Cart
-</button>
-        </div>
+    <!-- CONTACT -->
+    <section class="contact-section section-padding" id="contact">
+        <p class="eyebrow">WE WOULD LOVE TO HEAR FROM YOU</p>
+        <h2>Let's Talk Beauty.</h2>
+        <p>Have a question about our products? Contact us on WhatsApp.</p>
 
-        <div class="product">
-            <img src="images/outre-goddess-wave.jpg" alt="Outre goddess wave">
-            <h3>Outre Goddess Wave</h3>
-            <p>Beautiful waves for an elegant look.</p>
-             <p class="product-price">GH₵75</p>
-<select>
-    <option>1B - Natural Black</option>
-    <option>30 - Light Auburn</option>
-    <option>33 - Dark Auburn</option>
-    <option>Other colour (we will contact you)</option>
-</select>
-
-<button onclick="addToCart('outre goddess wave - ' + this.previousElementSibling.value, 75)">
-    Add to Cart
-</button>
-        </div>
-
-    </div>
-</section>
-
-<section id="cart" class="cart-section">
-    <p class="eyebrow">YOUR SELECTION</p>
-    <h2>My Shopping Cart</h2>
-    <p>Items in your cart: <strong id="cart-count">0</strong></p>
-
-    <div id="cart-items">
-        <p class="empty-cart">Your cart is empty.</p>
-    </div>
-
-    <div class="cart-bottom">
-        <h3 id="cart-total">Prices confirmed on WhatsApp</h3>
-        <button class="checkout-button" onclick="checkout()">
-            Checkout on WhatsApp
-        </button>
-        <button class="clear-button" onclick="clearCart()">
-            Clear Cart
-        </button>
-    </div>
-</section>
-
-<section id="contact" class="contact-section">
-    <p class="eyebrow">WE ARE HERE FOR YOU</p>
-    <h2>Contact Us</h2>
-    <p>Have questions or want to make an enquiry?</p>
-    <p>We would love to hear from you.</p>
-    <a href="https://wa.me/233552815647"
-       class="contact-button" target="_blank">
-        Chat with Us on WhatsApp
-    </a>
-</section>
+        <a href="https://wa.me/233552815647" target="_blank" rel="noopener" class="btn primary-btn">
+            Contact Us on WhatsApp
+        </a>
+    </section>
 
 </main>
 
-<footer>
-    <h2>GLOW & GLAM</h2>
-    <p>Beauty, Hair & Self-Care</p>
-    <p>© 2026 GLOW & GLAM. All rights reserved.</p>
+<!-- FOOTER -->
+<footer class="footer">
+    <a href="#home" class="footer-logo">GLOWMORA<span>.</span></a>
+
+    <p>Everything Beauty. All in One Place.</p>
+
+    <div class="footer-links">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#aura-glow">Aura Glow</a>
+        <a href="#braids">Braids Collection</a>
+        <a href="#contact">Contact</a>
+    </div>
+
+    <p class="copyright">© 2026 GLOWMORA. All rights reserved.</p>
 </footer>
 
 <script src="script.js"></script>
